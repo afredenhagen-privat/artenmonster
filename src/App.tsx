@@ -25,6 +25,7 @@ import { t, tierName } from './i18n/strings.ts'
 import { GuessInput } from './ui/GuessInput.tsx'
 import { GuessList } from './ui/GuessList.tsx'
 import { TreeView, type TierBild } from './ui/TreeView.tsx'
+import { HubLink } from './ui/HubLink.tsx'
 import { ResultCard } from './ui/ResultCard.tsx'
 import { Vollbild } from './ui/Vollbild.tsx'
 import { Konfetti } from './ui/Konfetti.tsx'
@@ -286,6 +287,7 @@ export function App() {
       {state.status === 'gewonnen' && <Konfetti key={runde} />}
       <div className="flex w-full flex-col gap-5 lg:max-w-sm">
         <header className="border-b border-linie pb-4">
+          <HubLink className="etikett mb-2 inline-block py-1 transition hover:text-knochen" />
           <div className="flex items-start justify-between gap-3">
             <div>
               <h1 className="font-tafel text-[28px] leading-none tracking-tight text-knochen">
